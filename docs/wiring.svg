@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 616" width="760" height="616" role="img" aria-labelledby="title">
+<title id="title">Switch 2 → UGREEN → Mac → Debug Probe → Pico → Switch 2</title>
+<defs>
+  <linearGradient id="silver" x2="1" y2="1"><stop stop-color="#eef4fc"/><stop offset="1" stop-color="#8797ac"/></linearGradient>
+  <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#495262"/><stop offset="1" stop-color="#172338"/></linearGradient>
+  <marker id="b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M1 1 16 8 1 15Z" fill="#2458bc"/></marker>
+  <marker id="r" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M1 1 16 8 1 15Z" fill="#ad4713"/></marker>
+  <g id="stick"><circle r="11" fill="#0a182a"/><circle r="8" fill="#414958" stroke="#798190" stroke-width="1.5"/></g>
+  <g id="edge"><circle r="3"/><circle cx="12" r="3"/><circle cx="24" r="3"/><circle cx="36" r="3"/><circle cx="48" r="3"/><circle cx="60" r="3"/><circle cx="72" r="3"/><circle cx="84" r="3"/><circle cx="96" r="3"/><circle cx="108" r="3"/></g>
+</defs>
+<rect width="760" height="616" fill="#f4f7fb" rx="18"/>
+<rect x="16" y="177" width="728" height="197" rx="18" fill="#e3eefc"/>
+<rect x="16" y="428" width="728" height="172" rx="18" fill="#fceee2"/>
+<g font-family="Arial, Hiragino Sans, sans-serif" font-size="22" font-weight="600" fill="#182b43" text-anchor="middle">
+<!-- Hand-held input goes to the computer, never directly to the dock. -->
+<g transform="translate(38,28)">
+<path d="M22 13 Q46 3 65 14H125Q146 3 168 13L175 35H15Z" fill="#1b263b"/>
+<path d="M25 16 Q42 8 64 16H126Q149 8 165 16C186 26 201 109 183 113Q171 118 146 84L44 84Q19 118 7 113C-11 109 4 26 25 16Z" fill="#fff" stroke="#5e708c" stroke-width="2.3"/>
+<path d="M39 87Q43 61 57 54L45 17H145L133 54Q148 61 152 87L131 83H60Z" fill="#202c40"/>
+<path d="M51 17H139L131 48H59Z" fill="#eff4fe" stroke="#6289e4" stroke-width="2"/>
+<use href="#stick" x="69" y="69"/><use href="#stick" x="121" y="69"/>
+<path d="M29 31V57M16 44H42" stroke="#41516b" stroke-width="8" stroke-linejoin="round"/>
+<g fill="#dde4ef" stroke="#647591" stroke-width="1.5"><circle cx="160" cy="31" r="5.8"/><circle cx="160" cy="57" r="5.8"/><circle cx="147" cy="44" r="5.8"/><circle cx="173" cy="44" r="5.8"/></g>
+</g>
+<text x="133" y="163">DualSense</text>
+<path d="M237 83H623V197" stroke="#ad4713" stroke-width="5" fill="none" marker-end="url(#r)"/>
+<text x="430" y="65" fill="#923c10">Human input</text>
+<text x="420" y="125" font-size="21" fill="#455673"></text>
+<!-- Console seated in dock. -->
+<g transform="translate(50,210)">
+<rect width="166" height="76" rx="16" fill="#1a2738"/>
+<path d="M25 0V76" stroke="#45c2fb" stroke-width="4"/><path d="M141 0V76" stroke="#ff7760" stroke-width="4"/>
+<rect x="29" y="6" width="108" height="59" fill="#0b1525"/>
+<use href="#stick" x="13" y="22"/><use href="#stick" x="153" y="54"/>
+<g fill="#7f8fa1"><circle cx="12" cy="44" r="3"/><circle cx="12" cy="58" r="3"/><circle cx="5" cy="51" r="3"/><circle cx="19" cy="51" r="3"/>
+<circle cx="153" cy="14" r="3"/><circle cx="153" cy="28" r="3"/><circle cx="146" cy="21" r="3"/><circle cx="160" cy="21" r="3"/></g>
+<rect x="26" y="24" width="114" height="63" rx="9" fill="url(#ink)" stroke="#19243b" stroke-width="2"/>
+<rect x="35" y="74" width="9" height="4" rx="2" fill="#91ea70"/>
+</g>
+<text x="133" y="327">Switch 2</text><text x="133" y="355" fill="#324d6a">Dock</text>
+<!-- Capture adaptor. -->
+<g transform="translate(323,231)">
+<rect x="0" y="0" width="90" height="46" rx="8" fill="url(#ink)"/>
+<path d="M4 6V40" stroke="#9aabba" stroke-width="4"/><text x="46" y="28" font-size="14" fill="#eaf0f6">UGREEN</text>
+<path d="M90 24H110" stroke="#243244" stroke-width="8"/><rect x="102" y="16" width="16" height="16" rx="2" fill="url(#silver)"/>
+</g>
+<text x="380" y="327">UGREEN 15389</text><text x="380" y="355" fill="#324d6a">Capture</text>
+<path d="M225 255H313" fill="none" stroke="#2458bc" stroke-width="5" marker-end="url(#b)"/><path d="M450 255H529" fill="none" stroke="#2458bc" stroke-width="5" marker-end="url(#b)"/>
+<g fill="#2458bc"><text x="269" y="240">HDMI</text><text x="491" y="240">USB</text><text x="379" y="207">Video</text></g>
+<!-- Mac. -->
+<g transform="translate(546,207)">
+<rect width="154" height="87" rx="8" fill="#19273e"/>
+<rect x="6" y="6" width="142" height="75" fill="#81c6ff"/>
+<path d="M6 50L38 26 66 51 116 19 148 46V81H6Z" fill="#7cb684"/>
+<path d="M69 48Q124 49 140 81H37Q94 61 69 48" fill="#f7f4e4"/><path d="M74 49Q111 58 86 81" fill="none" stroke="#758093" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M-12 87H166L157 94H-3Z" fill="url(#silver)" stroke="#668197"/>
+</g>
+<text x="623" y="327">Mac</text><text x="623" y="355" fill="#324d6a">Record / Drive</text>
+<path d="M623 370V456" fill="none" stroke="#ad4713" stroke-width="5" marker-end="url(#r)"/><path d="M531 494H218" fill="none" stroke="#ad4713" stroke-width="5" marker-end="url(#r)"/><path d="M133 458V370" fill="none" stroke="#ad4713" stroke-width="5" marker-end="url(#r)"/>
+<g fill="#963e11"><text x="381" y="452" font-size="23">Controls</text><text x="575" y="408">USB</text><text x="182" y="408">USB</text>
+<text x="374" y="478">UART</text><text x="374" y="530" font-size="20">TX · RX · GND</text></g>
+<!-- Probe and target board. -->
+<g transform="translate(554,463)">
+<rect width="138" height="61" rx="13" fill="#d1dee8" stroke="#7c899b" stroke-width="2"/>
+<rect x="8" y="6" width="122" height="49" rx="6" fill="#2d7565"/>
+<rect x="50" y="13" width="36" height="36" rx="4" fill="#203338"/>
+<path d="M9 13H44V34H15M90 19H126M89 39H126" stroke="#85bd95" stroke-width="2" fill="none"/>
+<rect x="-4" y="16" width="23" height="30" fill="#e8ebf4"/><rect x="119" y="10" width="20" height="13" fill="white"/><rect x="119" y="36" width="20" height="13" fill="white"/>
+<circle cx="36" cy="25" r="5" fill="#ffca53"/><circle cx="36" cy="42" r="5" fill="#c5ef80"/>
+</g>
+<g transform="translate(60,464)">
+<rect x="8" width="139" height="60" rx="6" fill="#087863"/>
+<g fill="#f1d29d"><use href="#edge" x="25" y="5"/><use href="#edge" x="25" y="55"/></g>
+<rect y="17" width="27" height="26" rx="3" fill="url(#silver)"/>
+<rect x="61" y="14" width="31" height="31" fill="#213538" transform="rotate(45 76 30)"/>
+<rect x="103" y="13" width="32" height="34" fill="url(#silver)"/>
+<rect x="32" y="21" width="15" height="16" fill="white"/><circle cx="39.5" cy="29" r="5" fill="#9ca5ad"/>
+</g>
+<text x="133" y="554">Pico 2 W</text><text x="133" y="582" fill="#6e4834">USB gamepad</text>
+<text x="623" y="554">Debug Probe</text><text x="623" y="582" fill="#6e4834">USB ↔ UART</text>
+</g></svg>
