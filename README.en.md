@@ -1,6 +1,6 @@
 # switch2-io
 
-[日本語](README.md)
+[日本語](README.md) · [Building an AI Driver for Mario Kart World](https://soskek.github.io/blog/posts/mario-kart-world/en/) (blog)
 
 This kit lets a Mac read the video from a Switch 2 and send it controller inputs from a DualSense or Python. You can record video, game audio and timestamped inputs. The driving models and gameplay recordings are not included.
 

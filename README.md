@@ -1,6 +1,6 @@
 # switch2-io
 
-[English](README.en.md)
+[English](README.en.md) · [マリオカートワールドの自動運転AIの作成](https://soskek.github.io/blog/posts/mario-kart-world/)（ブログ）
 
 Switch 2の画面をMacで読み、DualSenseまたはPythonからSwitch 2にコントローラ入力を送るためのコードです。映像、ゲーム音、入力時刻を記録できます。自動運転のモデルやゲームの録画は含みません。
 
