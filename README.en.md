@@ -178,7 +178,3 @@ After the recording bridge exits, pass the actual folder it printed under `direc
 - In `events.jsonl`, a `frame` event records the capture timestamp and frame number. A `controller_send` event includes the `state`, `command_id`, send time and success flag. Use the `frame_id` and `command_id` in `bridge_action` to associate an input with the frame that prompted it.
 - Image `capture_monotonic_ns` and input `send_monotonic_ns` use the same monotonic clock on the Mac, in nanoseconds. Frames can drop, so dividing the frame index by 60 won’t give you a reliable timestamp. The Pico’s acknowledgment and the moment the game applies an input are separate events.
 - Keep `runs/` out of commits. It contains raw recordings and device information.
-
-## Example request for a coding agent
-
-> Read README.en.md and AGENTS.md and run the synthetic tests first. Then list video and audio devices on this Mac and try recording alone. Report a sample frame, whether there’s audio, the recording path and the verification results after closing the recording. Check the wiring and device names, test the UART response, then read DualSense inputs without sending them. When we try sending inputs on the actual console, report separately whether you could match the inputs to frames in the log and whether the Switch 2 screen responded.
